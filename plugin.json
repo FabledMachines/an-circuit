@@ -1,0 +1,17 @@
+{
+  "name": "AN Circuit",
+  "manufacturer": "Fabled Machines",
+  "version": "1.2.28",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Tuze",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/an-circuit-arm32.so",
+  "file64": "VST/an-circuit-arm64.so",
+  "description": "Dual-oscillator virtual-analog instrument with scene morphing and grouped Q-Link controls.",
+  "author": "Fabled Machines",
+  "url": "",
+  "license": "MIT"
+}
